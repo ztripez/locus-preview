@@ -1,5 +1,9 @@
 # Locus
 
+> **Locus has moved to [Unclouded Labs](https://github.com/Unclouded-Labs/locus).**
+> Visit the new repository for [releases](https://github.com/Unclouded-Labs/locus/releases)
+> and [issue reports](https://github.com/Unclouded-Labs/locus/issues).
+
 Locus helps you and your coding agent decide where a change belongs. You keep
 a map of the project's components and their responsibilities in
 `architecture.locus`. Short `@locus` comments connect the map to source files.
